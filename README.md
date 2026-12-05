@@ -55,21 +55,14 @@ Project Domain
 Electronics and Communication Engineering (ECE)
 
 
-## Project Gallery
+## Hardware Setup
+![Hardware Setup](<Hardware Setup.jpg>)
 
-### Hardware Setup
-![Hardware Setup](Hardware%20Setup.jpg)
+## Block Diagram
+![Block Diagram](<block diagram.jpg>)
 
-### Block Diagram
-![Block Diagram](block%20diagram.jpg)
+## Automatic Unloading and Station Detection
+![Automatic Unloading](<Automatic Unloading&Station Detection.jpg>)
 
-### Automatic Unloading and Station Detection
-![Automatic Unloading](Automatic%20Unloading%20%26%20Station%20Detection.jpg)
-
-### Project Image
-![Project Image](WhatsApp%20Image%20%20%202026-12-05%20at%20%206.15.04%20PM.jpeg)
-### Demonstration
-![Demonstration](Demonstration.jpg)
-### Project Demonstration
-
-![Project Image 4](YOUR_IMAGE_FILENAME.jpg)
+## Project Image
+![Project Image](<WhatsApp Image 2026-12-05 at 6.15.04 PM.jpeg>)
