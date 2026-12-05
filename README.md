@@ -53,3 +53,21 @@ Embedded Systems | Hardware Design | Software Development | Sensor Interfacing |
 Project Domain
 
 Electronics and Communication Engineering (ECE)
+
+
+ ## Project Gallery
+
+### Hardware Setup
+
+![Hardware Setup](Hardware%20Setup.jpg)
+
+### Block Diagram
+
+![Block Diagram](Block%20diagram.jpg)
+ ### Project Implementation
+
+![Project Image 3](YOUR_IMAGE_FILENAME.jpg)
+
+### Project Demonstration
+
+![Project Image 4](YOUR_IMAGE_FILENAME.jpg)
