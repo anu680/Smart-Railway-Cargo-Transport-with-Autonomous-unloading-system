@@ -61,11 +61,13 @@ Electronics and Communication Engineering (ECE)
 ![Hardware Setup](Hardware%20Setup.jpg)
 
 ### Block Diagram
-![Block Diagram](Block%20Diagram.jpg)
+![Block Diagram](block%20diagram.jpg)
 
-### Project Implementation
-![Project Implementation](Project%20Implementation.jpg)
+### Automatic Unloading and Station Detection
+![Automatic Unloading](Automatic%20Unloading%20%26%20Station%20Detection.jpg)
 
+### Project Image
+![Project Image](WhatsApp%20Image%20%20%202026-12-05%20at%20%206.15.04%20PM.jpeg)
 ### Demonstration
 ![Demonstration](Demonstration.jpg)
 ### Project Demonstration
