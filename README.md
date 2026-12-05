@@ -55,19 +55,19 @@ Project Domain
 Electronics and Communication Engineering (ECE)
 
 
- ## Project Gallery
+## Project Gallery
 
 ### Hardware Setup
-
 ![Hardware Setup](Hardware%20Setup.jpg)
 
 ### Block Diagram
+![Block Diagram](Block%20Diagram.jpg)
 
-![Block Diagram](Block%20diagram.jpg)
- ### Project Implementation
+### Project Implementation
+![Project Implementation](Project%20Implementation.jpg)
 
-![Project Image 3](YOUR_IMAGE_FILENAME.jpg)
-
+### Demonstration
+![Demonstration](Demonstration.jpg)
 ### Project Demonstration
 
 ![Project Image 4](YOUR_IMAGE_FILENAME.jpg)
